@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://b7nw4yxqqx31t"]
+
+[ext_resource type="Script" uid="uid://cp4ta4h45284l" path="res://scenes/minigames/savior_assembly.gd" id="1_eqmma"]
+
+[node name="SaviorAssembly" type="Control" unique_id=811534499]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_eqmma")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1878404187]
+layout_mode = 0
+offset_left = 180.0
+offset_top = 25.0
+offset_right = 859.0
+offset_bottom = 331.0
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=819759404]
+layout_mode = 2
+text = "Финальная сборка: Спаситель"
+
+[node name="InstructionLabel" type="Label" parent="VBoxContainer" unique_id=53188870]
+layout_mode = 2
+text = "Надень защиту. Помести Базу, Активатор и кислород в три разные колбы, затем проведи финальную сборку."
+
+[node name="SafetyLabel" type="Label" parent="VBoxContainer" unique_id=837579826]
+layout_mode = 2
+text = "Защита: ничего не надето."
+
+[node name="SafetyRow" type="HBoxContainer" parent="VBoxContainer" unique_id=940816050]
+layout_mode = 2
+
+[node name="EquipMaskButton" type="Button" parent="VBoxContainer/SafetyRow" unique_id=106980861]
+layout_mode = 2
+text = "Надеть маску"
+
+[node name="EquipGogglesButton" type="Button" parent="VBoxContainer/SafetyRow" unique_id=2066771875]
+layout_mode = 2
+text = "Надеть очки"
+
+[node name="EquipGlovesButton" type="Button" parent="VBoxContainer/SafetyRow" unique_id=1752732688]
+layout_mode = 2
+text = "Надеть перчатки"
+
+[node name="SelectedReagentLabel" type="Label" parent="VBoxContainer" unique_id=639309577]
+layout_mode = 2
+text = "Реагент: ничего не выбрано"
+
+[node name="ReagentsRow" type="HBoxContainer" parent="VBoxContainer" unique_id=993121901]
+layout_mode = 2
+
+[node name="BaseButton" type="Button" parent="VBoxContainer/ReagentsRow" unique_id=332245162]
+layout_mode = 2
+text = "База"
+
+[node name="ActivatorButton" type="Button" parent="VBoxContainer/ReagentsRow" unique_id=385769707]
+layout_mode = 2
+text = "Активатор"
+
+[node name="OxygenButton" type="Button" parent="VBoxContainer/ReagentsRow" unique_id=1981472857]
+layout_mode = 2
+text = "Кислород"
+
+[node name="FlasksRow" type="HBoxContainer" parent="VBoxContainer" unique_id=713561268]
+layout_mode = 2
+
+[node name="Flask01Button" type="Button" parent="VBoxContainer/FlasksRow" unique_id=1306426245]
+layout_mode = 2
+text = "Колба 1: пусто"
+
+[node name="Flask02Button" type="Button" parent="VBoxContainer/FlasksRow" unique_id=1909304303]
+layout_mode = 2
+text = "Колба 2: пусто"
+
+[node name="Flask03Button" type="Button" parent="VBoxContainer/FlasksRow" unique_id=957065614]
+layout_mode = 2
+text = "Колба 3: пусто"
+
+[node name="ConductExperimentButton" type="Button" parent="VBoxContainer" unique_id=1798560611]
+layout_mode = 2
+text = "Провести опыт"
+
+[node name="ResultLabel" type="Label" parent="VBoxContainer" unique_id=1269792791]
+layout_mode = 2
+
+[node name="CloseExperimentButton" type="Button" parent="VBoxContainer" unique_id=143675310]
+layout_mode = 2
+text = "Закрыть лабораторный стол"

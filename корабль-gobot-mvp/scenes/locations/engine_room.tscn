@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://bvpqhsrmei10v"]
+
+[node name="EngineRoom" type="Control" unique_id=236536538]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2039786825]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 110.0
+offset_right = 579.0
+offset_bottom = 195.0
+
+[node name="EngineTitleLabel" type="Label" parent="VBoxContainer" unique_id=1111094340]
+layout_mode = 2
+text = "Машинное отделение"
+
+[node name="EngineDescriptionLabel" type="Label" parent="VBoxContainer" unique_id=1339988360]
+layout_mode = 2
+text = "Здесь можно найти оборудование и реагенты для опыта."
+
+[node name="StartEngineMinigameButton" type="Button" parent="VBoxContainer" unique_id=616242919]
+layout_mode = 2
+text = "Осмотреть рабочее место"

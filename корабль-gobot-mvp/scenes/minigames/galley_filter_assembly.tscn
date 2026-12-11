@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://beek8ynbrarj7"]
+
+[node name="GalleyFilterAssembly" type="Control" unique_id=969945864]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1249201230]
+layout_mode = 0
+offset_left = 180.0
+offset_top = 80.0
+offset_right = 736.0
+offset_bottom = 281.0
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=2062481570]
+layout_mode = 2
+text = "Сборка фильтра"
+
+[node name="InstructionLabel" type="Label" parent="VBoxContainer" unique_id=613247426]
+layout_mode = 2
+text = "Выбери слой, затем помести его в кассету фильтра. Порядок важен."
+
+[node name="ProgressLabel" type="Label" parent="VBoxContainer" unique_id=2018439728]
+layout_mode = 2
+text = "Фильтр: пуст"
+
+[node name="SelectedPartLabel" type="Label" parent="VBoxContainer" unique_id=2124671686]
+layout_mode = 2
+text = "Выбрано: ничего"
+
+[node name="PartsRow" type="HBoxContainer" parent="VBoxContainer" unique_id=2067888077]
+layout_mode = 2
+
+[node name="PrefilterButton" type="Button" parent="VBoxContainer/PartsRow" unique_id=1551392046]
+layout_mode = 2
+text = "Предфильтр"
+
+[node name="CharcoalLayerButton" type="Button" parent="VBoxContainer/PartsRow" unique_id=746607361]
+layout_mode = 2
+text = "Слой активированного угля"
+
+[node name="MeshLayerButton" type="Button" parent="VBoxContainer/PartsRow" unique_id=1719390173]
+layout_mode = 2
+text = "Сетка"
+
+[node name="FilterCassetteButton" type="Button" parent="VBoxContainer" unique_id=384372010]
+layout_mode = 2
+text = "Поместить выбранный слой в кассету"
+
+[node name="ResultLabel" type="Label" parent="VBoxContainer" unique_id=272705143]
+layout_mode = 2
+text = "Фильтр готов.
+Пабло передал активированный уголь."
+
+[node name="ReturnToGalleyButton" type="Button" parent="VBoxContainer" unique_id=1875715620]
+visible = false
+layout_mode = 2
+text = "Вернуться к Пабло"

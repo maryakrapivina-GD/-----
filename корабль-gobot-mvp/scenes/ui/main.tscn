@@ -1,0 +1,97 @@
+[gd_scene format=3 uid="uid://be48tquuxrqo"]
+
+[ext_resource type="PackedScene" uid="uid://bpcrdbquddwdl" path="res://scenes/ui/hud.tscn" id="1_0ay0p"]
+[ext_resource type="Script" uid="uid://dut2dbndxhva6" path="res://scripts/systems/main.gd" id="1_vspwy"]
+[ext_resource type="PackedScene" uid="uid://caj4nt3rl6itg" path="res://scenes/locations/cabin.tscn" id="2_2p1s2"]
+[ext_resource type="PackedScene" uid="uid://cwcgvu6md4j63" path="res://scenes/locations/medbay.tscn" id="4_7n028"]
+[ext_resource type="PackedScene" uid="uid://cbotmp0mekami" path="res://scenes/locations/medicine_sort.tscn" id="5_7n028"]
+[ext_resource type="PackedScene" uid="uid://c424d1g4tposo" path="res://scenes/locations/Lab01.tscn" id="6_jvuow"]
+[ext_resource type="PackedScene" uid="uid://1iknovcpxuge" path="res://scenes/minigames/lab_01_log_check.tscn" id="7_aain1"]
+[ext_resource type="Script" uid="uid://bblimdsd147uw" path="res://scenes/locations/lab_01.gd" id="7_f8067"]
+[ext_resource type="PackedScene" uid="uid://dfategpje0aol" path="res://scenes/locations/lab_02.tscn" id="9_yiij1"]
+[ext_resource type="PackedScene" uid="uid://byjlfhlsrqcwp" path="res://scenes/minigames/Lab02ToolCase.tscn" id="10_dpyut"]
+[ext_resource type="PackedScene" uid="uid://bvpqhsrmei10v" path="res://scenes/locations/engine_room.tscn" id="11_t1dln"]
+[ext_resource type="Script" uid="uid://dd77d14q88kh0" path="res://scenes/locations/engine_room.gd" id="12_6ic3k"]
+[ext_resource type="PackedScene" uid="uid://bkmv8mlkh44et" path="res://scenes/minigames/engine_room_assembly.tscn" id="13_gph5m"]
+[ext_resource type="Script" uid="uid://bkgnxnfpld3vf" path="res://scenes/minigames/engine_room_assembly.gd" id="14_gph5m"]
+[ext_resource type="PackedScene" uid="uid://bhqr25va6tl1g" path="res://scenes/minigames/experiment_01.tscn" id="15_xbw52"]
+[ext_resource type="PackedScene" uid="uid://cpxow6fcj7vv4" path="res://scenes/locations/galley.tscn" id="16_qmqn8"]
+[ext_resource type="PackedScene" uid="uid://beek8ynbrarj7" path="res://scenes/minigames/galley_filter_assembly.tscn" id="17_55yel"]
+[ext_resource type="Script" uid="uid://2ta1jl6iqnoi" path="res://scenes/minigames/galley_filter_assembly.gd" id="18_26ekd"]
+[ext_resource type="PackedScene" uid="uid://dgeaxlkvdkr4b" path="res://scenes/minigames/experiment_02.tscn" id="19_hfsfw"]
+[ext_resource type="PackedScene" uid="uid://b7nw4yxqqx31t" path="res://scenes/minigames/savior_assembly.tscn" id="20_wweun"]
+[ext_resource type="PackedScene" uid="uid://cmwm7cxt6yc7u" path="res://scenes/freezer.tscn" id="21_rvf5f"]
+[ext_resource type="Script" uid="uid://coq7acjfqplkm" path="res://scenes/freezer.gd" id="22_uk7en"]
+
+[node name="Game" type="Node" unique_id=1092204168]
+script = ExtResource("1_vspwy")
+
+[node name="HUD" parent="." unique_id=1967707498 instance=ExtResource("1_0ay0p")]
+
+[node name="Cabin" parent="." unique_id=1265059183 instance=ExtResource("2_2p1s2")]
+offset_left = 116.0
+offset_top = -53.0
+offset_right = 116.0
+offset_bottom = -53.0
+
+[node name="Medbay" parent="." unique_id=1469297720 instance=ExtResource("4_7n028")]
+offset_left = 106.0
+offset_top = 34.0
+offset_right = 106.0
+offset_bottom = 34.0
+
+[node name="MedicineSort" parent="." unique_id=2098970350 instance=ExtResource("5_7n028")]
+visible = false
+
+[node name="Lab01" parent="." unique_id=1481312783 instance=ExtResource("6_jvuow")]
+offset_left = 118.0
+offset_top = 68.0
+offset_right = 118.0
+offset_bottom = 68.0
+script = ExtResource("7_f8067")
+
+[node name="Lab01LogCheck" parent="." unique_id=1171478794 instance=ExtResource("7_aain1")]
+offset_left = 213.0
+offset_top = 72.0
+offset_right = 107.0
+offset_bottom = -5.0
+
+[node name="Lab02" parent="." unique_id=1238786122 instance=ExtResource("9_yiij1")]
+offset_left = 56.0
+offset_top = 58.0
+offset_right = 56.0
+offset_bottom = 58.0
+
+[node name="Lab02ToolCase" parent="." unique_id=1860058839 instance=ExtResource("10_dpyut")]
+offset_left = 172.0
+offset_top = 68.0
+offset_right = 172.0
+offset_bottom = 68.0
+
+[node name="EngineRoom" parent="." unique_id=236536538 instance=ExtResource("11_t1dln")]
+anchors_preset = -1
+anchor_bottom = 1.312
+offset_left = 110.0
+offset_top = 54.0
+offset_right = 110.0
+offset_bottom = -58.320007
+script = ExtResource("12_6ic3k")
+
+[node name="EngineRoomAssembly" parent="." unique_id=1643112821 instance=ExtResource("13_gph5m")]
+script = ExtResource("14_gph5m")
+
+[node name="Experiment01" parent="." unique_id=811534499 instance=ExtResource("15_xbw52")]
+
+[node name="Galley" parent="." unique_id=629208546 instance=ExtResource("16_qmqn8")]
+
+[node name="GalleyFilterAssembly" parent="." unique_id=969945864 instance=ExtResource("17_55yel")]
+visible = false
+script = ExtResource("18_26ekd")
+
+[node name="Experiment02" parent="." unique_id=649365192 instance=ExtResource("19_hfsfw")]
+visible = false
+
+[node name="SaviorAssembly" parent="." unique_id=1455982975 instance=ExtResource("20_wweun")]
+
+[node name="Freezer" parent="." unique_id=415893866 instance=ExtResource("21_rvf5f")]
+script = ExtResource("22_uk7en")

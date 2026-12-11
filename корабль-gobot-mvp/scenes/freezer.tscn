@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://cmwm7cxt6yc7u"]
+
+[node name="Freezer" type="Control" unique_id=415893866]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=470458692]
+layout_mode = 0
+offset_left = 180.0
+offset_top = 150.0
+offset_right = 623.0
+offset_bottom = 235.0
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=2046767098]
+layout_mode = 2
+text = "Морозильная камера"
+
+[node name="StatusLabel" type="Label" parent="VBoxContainer" unique_id=1908682313]
+layout_mode = 2
+text = "Передо мной герметичный бокс с опасным образцом."
+
+[node name="OpenVirusBoxButton" type="Button" parent="VBoxContainer" unique_id=1133007356]
+layout_mode = 2
+text = "Открыть бокс с вирусом"
+
+[node name="ApplySaviorButton" type="Button" parent="VBoxContainer" unique_id=987376057]
+visible = false
+layout_mode = 2
+text = "Применить Спаситель"

@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://c424d1g4tposo"]
+
+[node name="res___scenes_locations_lab_01" type="Control" unique_id=1481312783]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1839934089]
+layout_mode = 0
+offset_left = 200.0
+offset_top = 80.0
+offset_right = 240.0
+offset_bottom = 120.0
+
+[node name="LabTitleLabel" type="Label" parent="VBoxContainer" unique_id=1992718468]
+layout_mode = 2
+text = "Лаборатория №1"
+
+[node name="ThoughtLabel" type="Label" parent="VBoxContainer" unique_id=1299269461]
+layout_mode = 2
+text = "«Изопропанол в шкафу. Он мне нужен!»"
+
+[node name="TalkToLabTechButton" type="Button" parent="VBoxContainer" unique_id=405334947]
+layout_mode = 2
+text = "Поговорить с лаборантом"
+
+[node name="TakeIsopropanolButton" type="Button" parent="VBoxContainer" unique_id=1179730501]
+layout_mode = 2
+text = "Взять изопропанол из шкафа"
+
+[node name="CabinetStatusLabel" type="Label" parent="VBoxContainer" unique_id=1320467928]
+layout_mode = 2
+
+[node name="GoToLab02Button" type="Button" parent="VBoxContainer" unique_id=1213343814]
+visible = false
+layout_mode = 2
+text = "Перейти в Лабораторию №2"

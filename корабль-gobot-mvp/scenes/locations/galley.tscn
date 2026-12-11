@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://cpxow6fcj7vv4"]
+
+[ext_resource type="Script" uid="uid://blbkf2ba1t6q3" path="res://scenes/locations/galley.gd" id="1_el8eb"]
+
+[node name="Galley" type="Control" unique_id=629208546]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_el8eb")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=244286073]
+layout_mode = 0
+offset_left = 180.0
+offset_top = 100.0
+offset_right = 694.0
+offset_bottom = 211.0
+
+[node name="GalleyTitleLabel" type="Label" parent="VBoxContainer" unique_id=1840976227]
+layout_mode = 2
+text = "Камбуз"
+
+[node name="PabloTextLabel" type="Label" parent="VBoxContainer" unique_id=2114274535]
+layout_mode = 2
+text = "Пабло: «Мне нужен активатор.
+Помоги собрать фильтр — тогда я отдам 
+тебе активированный уголь»."
+
+[node name="TalkToPabloButton" type="Button" parent="VBoxContainer" unique_id=1849964282]
+layout_mode = 2
+text = "Помочь Пабло собрать фильтр"
+
+[node name="ReturnToCabinButton" type="Button" parent="VBoxContainer" unique_id=1863995534]
+visible = false
+layout_mode = 2
+text = "Вернуться в каюту"

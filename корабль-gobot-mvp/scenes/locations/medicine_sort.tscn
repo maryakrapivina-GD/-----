@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://cbotmp0mekami"]
+
+[ext_resource type="Script" uid="uid://dwbrcyrx3uld7" path="res://scenes/locations/medicine_sort.gd" id="1_y1ft3"]
+
+[node name="MedicineSort" type="Control" unique_id=2098970350]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_y1ft3")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=438911201]
+layout_mode = 0
+offset_left = 200.0
+offset_top = 80.0
+offset_right = 881.0
+offset_bottom = 289.0
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=1033137858]
+layout_mode = 2
+text = "Сортировка лекарств"
+
+[node name="InstructionLabel" type="Label" parent="VBoxContainer" unique_id=53907156]
+layout_mode = 2
+text = "Выберите упаковку, затем подходящую ячейку."
+
+[node name="SelectedLabel" type="Label" parent="VBoxContainer" unique_id=2032725981]
+layout_mode = 2
+text = "Выбрано: ничего"
+
+[node name="PacksRow" type="HBoxContainer" parent="VBoxContainer" unique_id=499583075]
+layout_mode = 2
+
+[node name="PackPainkillerButton" type="Button" parent="VBoxContainer/PacksRow" unique_id=1370683367]
+layout_mode = 2
+text = "Обезбол."
+
+[node name="PackAntibioticButton" type="Button" parent="VBoxContainer/PacksRow" unique_id=507001053]
+layout_mode = 2
+text = "Антибиотик"
+
+[node name="PackAntisepticButton" type="Button" parent="VBoxContainer/PacksRow" unique_id=291131300]
+layout_mode = 2
+text = "Антисептик"
+
+[node name="PackExpiredButton" type="Button" parent="VBoxContainer/PacksRow" unique_id=1622196591]
+layout_mode = 2
+text = "Просрочено"
+
+[node name="TargetsRow" type="HBoxContainer" parent="VBoxContainer" unique_id=309581430]
+layout_mode = 2
+
+[node name="SlotPainkillerButton" type="Button" parent="VBoxContainer/TargetsRow" unique_id=592311549]
+layout_mode = 2
+text = "Боль"
+
+[node name="SlotAntibioticButton" type="Button" parent="VBoxContainer/TargetsRow" unique_id=1864825038]
+layout_mode = 2
+text = "Антибиотик"
+
+[node name="SlotAntisepticButton" type="Button" parent="VBoxContainer/TargetsRow" unique_id=710352932]
+layout_mode = 2
+text = "Антисептик"
+
+[node name="DisposalButton" type="Button" parent="VBoxContainer/TargetsRow" unique_id=2035679484]
+layout_mode = 2
+text = "Утилизация"
+
+[node name="ResultLabel" type="Label" parent="VBoxContainer" unique_id=1572925222]
+layout_mode = 2
+
+[node name="ReturnToCabinButton" type="Button" parent="VBoxContainer" unique_id=88014155]
+layout_mode = 2
+text = "Вернуться в каюту "

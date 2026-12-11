@@ -1,0 +1,104 @@
+[gd_scene format=3 uid="uid://caj4nt3rl6itg"]
+
+[ext_resource type="Script" uid="uid://bnln8cmrrmkll" path="res://scenes/locations/cabin.gd" id="1_nb8ab"]
+
+[node name="Cabin" type="Control" unique_id=1265059183]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_nb8ab")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=421197418]
+layout_mode = 0
+offset_left = 200.0
+offset_top = 80.0
+offset_right = 531.0
+offset_bottom = 203.0
+
+[node name="CabinTitleLabel" type="Label" parent="VBoxContainer" unique_id=836272065]
+layout_mode = 2
+text = "Каюта Маркуса"
+
+[node name="TableStatusLabel" type="Label" parent="VBoxContainer" unique_id=1105004519]
+layout_mode = 2
+text = "Лабораторный стол:"
+
+[node name="InstallGogglesButton" type="Button" parent="VBoxContainer" unique_id=759382522]
+layout_mode = 2
+text = "Установить защитные очки на стол"
+
+[node name="InstallGlovesButton" type="Button" parent="VBoxContainer" unique_id=197371499]
+layout_mode = 2
+text = "Установить рабочие перчатки на стол"
+
+[node name="StoreMaskButton" type="Button" parent="VBoxContainer" unique_id=1278273247]
+layout_mode = 2
+text = "Положить маску на лабораторный стол"
+
+[node name="StoreOxygenButton" type="Button" parent="VBoxContainer" unique_id=1234107702]
+layout_mode = 2
+text = "Убрать кислород в тайник"
+
+[node name="StorePeroxideButton" type="Button" parent="VBoxContainer" unique_id=567163281]
+layout_mode = 2
+text = "Убрать перекись водорода в тайник"
+
+[node name="GoToMedbayButton" type="Button" parent="VBoxContainer" unique_id=1638041548]
+layout_mode = 2
+text = "Перейти в медпункт"
+
+[node name="GoToLab01Button" type="Button" parent="VBoxContainer" unique_id=889602121]
+layout_mode = 2
+text = "Перейти в Лабораторию №1"
+
+[node name="InstallLab02ToolSetButton" type="Button" parent="VBoxContainer" unique_id=1562807407]
+layout_mode = 2
+text = "Установить набор для опытов на стол"
+
+[node name="StoreIsopropanolButton" type="Button" parent="VBoxContainer" unique_id=1681056030]
+layout_mode = 2
+text = "Убрать изопропанол в тайник"
+
+[node name="GoToEngineButton" type="Button" parent="VBoxContainer" unique_id=391414828]
+layout_mode = 2
+text = "Перейти в машинное отделение"
+
+[node name="InstallHeatproofSetButton" type="Button" parent="VBoxContainer" unique_id=852321638]
+visible = false
+layout_mode = 2
+text = "Установить жаростойкий набор"
+
+[node name="UnpackActivatorPackButton" type="Button" parent="VBoxContainer" unique_id=2007178753]
+visible = false
+layout_mode = 2
+text = "Распаковать пакет реагентов"
+
+[node name="StartExperiment01Button" type="Button" parent="VBoxContainer" unique_id=2042939120]
+visible = false
+layout_mode = 2
+text = "Начать опыт №1"
+
+[node name="GoToGalleyButton" type="Button" parent="VBoxContainer" unique_id=166044173]
+layout_mode = 2
+text = "Перейти в камбуз"
+
+[node name="StartExperiment02Button" type="Button" parent="VBoxContainer" unique_id=1316327545]
+layout_mode = 2
+text = "Подготовить и начать опыт №2"
+
+[node name="StartSaviorAssemblyButton" type="Button" parent="VBoxContainer" unique_id=727136210]
+layout_mode = 2
+text = "Подготовить финальную сборку"
+
+[node name="FinalRushLabel" type="Label" parent="VBoxContainer" unique_id=975941635]
+visible = false
+layout_mode = 2
+text = "Времени почти не осталось. Надо срочно в морозильную камеру."
+
+[node name="GoToFreezerButton" type="Button" parent="VBoxContainer" unique_id=1792341782]
+visible = false
+layout_mode = 2
+text = "Перейти в морозильную камеру"

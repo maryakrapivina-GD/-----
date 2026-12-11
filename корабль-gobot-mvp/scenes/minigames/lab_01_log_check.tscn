@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://1iknovcpxuge"]
+
+[ext_resource type="Script" uid="uid://n6psqp3pxm50" path="res://scenes/minigames/lab_01_log_check.gd" id="1_3jdyb"]
+
+[node name="Lab01LogCheck" type="Control" unique_id=1171478794]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 69.0
+offset_top = 26.0
+offset_right = -37.0
+offset_bottom = -51.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3jdyb")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2138174283]
+layout_mode = 0
+offset_left = 130.0
+offset_top = 5.0
+offset_right = 483.0
+offset_bottom = 283.0
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=819734357]
+layout_mode = 2
+text = "
+Проверка журнала образцов"
+
+[node name="InstructionLabel" type="Label" parent="VBoxContainer" unique_id=129426737]
+layout_mode = 2
+text = "
+Выберите контейнер,
+затем соответствующую запись в журнале."
+
+[node name="SelectedLabel" type="Label" parent="VBoxContainer" unique_id=1677418101]
+layout_mode = 2
+text = "
+Выбрано: ничего"
+
+[node name="SamplesRow" type="HBoxContainer" parent="VBoxContainer" unique_id=831293831]
+layout_mode = 2
+
+[node name="SampleAButton" type="Button" parent="VBoxContainer/SamplesRow" unique_id=1825559742]
+layout_mode = 2
+text = "Контейнер A"
+
+[node name="SampleBButton" type="Button" parent="VBoxContainer/SamplesRow" unique_id=571583544]
+layout_mode = 2
+text = "Контейнер B"
+
+[node name="SampleCButton" type="Button" parent="VBoxContainer/SamplesRow" unique_id=1272721862]
+layout_mode = 2
+text = "Контейнер C"
+
+[node name="JournalRowsRow" type="HBoxContainer" parent="VBoxContainer" unique_id=1989754227]
+layout_mode = 2
+
+[node name="LogRowAButton" type="Button" parent="VBoxContainer/JournalRowsRow" unique_id=293304437]
+layout_mode = 2
+text = "Запись A"
+
+[node name="LogRowBButton" type="Button" parent="VBoxContainer/JournalRowsRow" unique_id=1807187720]
+layout_mode = 2
+text = "Запись B"
+
+[node name="LogRowCButton" type="Button" parent="VBoxContainer/JournalRowsRow" unique_id=1214566814]
+layout_mode = 2
+text = "Запись C"
+
+[node name="ResultLabel" type="Label" parent="VBoxContainer" unique_id=1121721230]
+layout_mode = 2
+
+[node name="ReturnToLab01Button" type="Button" parent="VBoxContainer" unique_id=465952852]
+visible = false
+layout_mode = 2
+text = "Вернуться в Лабораторию №1"

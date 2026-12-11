@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://byjlfhlsrqcwp"]
+
+[ext_resource type="Script" uid="uid://c0i5w326x8n6a" path="res://scenes/minigames/lab_02_tool_case.gd" id="1_o4vrd"]
+
+[node name="Lab02ToolCase" type="Control" unique_id=1860058839]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 160.0
+offset_top = 70.0
+offset_right = 160.0
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_o4vrd")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=241238243]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 10.0
+offset_right = 407.0
+offset_bottom = 210.0
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=715843527]
+layout_mode = 2
+text = "Собрать набор инструментов"
+
+[node name="InstructionLabel" type="Label" parent="VBoxContainer" unique_id=966466916]
+layout_mode = 2
+text = "Выберите инструмент,
+затем его ячейку в кейсе."
+
+[node name="SelectedLabel" type="Label" parent="VBoxContainer" unique_id=1771789897]
+layout_mode = 2
+text = "Выбрано: ничего"
+
+[node name="ToolsRow" type="HBoxContainer" parent="VBoxContainer" unique_id=1138335416]
+layout_mode = 2
+
+[node name="ToolFlaskButton" type="Button" parent="VBoxContainer/ToolsRow" unique_id=1108303576]
+layout_mode = 2
+text = "Колба"
+
+[node name="ToolPipetteButton" type="Button" parent="VBoxContainer/ToolsRow" unique_id=1152080300]
+layout_mode = 2
+text = "Пипетка"
+
+[node name="ToolSpatulaButton" type="Button" parent="VBoxContainer/ToolsRow" unique_id=919422127]
+layout_mode = 2
+text = "Шпатель"
+
+[node name="ToolTweezersButton" type="Button" parent="VBoxContainer/ToolsRow" unique_id=1449657811]
+layout_mode = 2
+text = "Пинцет
+"
+
+[node name="SlotsRow" type="HBoxContainer" parent="VBoxContainer" unique_id=58078781]
+layout_mode = 2
+
+[node name="SlotFlaskButton" type="Button" parent="VBoxContainer/SlotsRow" unique_id=522601720]
+layout_mode = 2
+text = "Колба"
+
+[node name="SlotPipetteButton" type="Button" parent="VBoxContainer/SlotsRow" unique_id=286621122]
+layout_mode = 2
+text = "Пипетка"
+
+[node name="SlotSpatulaButton" type="Button" parent="VBoxContainer/SlotsRow" unique_id=1188999877]
+layout_mode = 2
+text = "Шпатель"
+
+[node name="SlotTweezersButton" type="Button" parent="VBoxContainer/SlotsRow" unique_id=927606019]
+layout_mode = 2
+text = "Пинцет"
+
+[node name="ResultLabel" type="Label" parent="VBoxContainer" unique_id=1692522056]
+layout_mode = 2
+
+[node name="ReturnToCabinButton" type="Button" parent="VBoxContainer" unique_id=1482817939]
+visible = false
+layout_mode = 2
+text = "Вернуться в каюту"

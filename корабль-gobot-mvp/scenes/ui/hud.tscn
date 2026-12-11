@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://bpcrdbquddwdl"]
+
+[sub_resource type="GDScript" id="GDScript_nu6u6"]
+script/source = "extends \"res://scenes/ui/hud.gd\"
+"
+
+[node name="HUD" type="Control" unique_id=1967707498]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = SubResource("GDScript_nu6u6")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=215118899]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TimeLabel" type="Label" parent="VBoxContainer" unique_id=490762104]
+layout_mode = 2
+
+[node name="InventoryLabel" type="Label" parent="VBoxContainer" unique_id=1625472066]
+layout_mode = 2
